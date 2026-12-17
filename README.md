@@ -1,6 +1,4 @@
-# mindpro-desktop-chatbot
-
-# MyAI — Python Desktop AI Assistant
+# MindPro — Python Desktop AI Chatbot
 
 MindPro is a desktop AI Chatbot built with Python and CustomTkinter.
 It connects to different AI models through OpenRouter and provides
