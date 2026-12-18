@@ -84,13 +84,3 @@ MindPro is an ongoing personal development project.
 The interface and multi-model integration are being developed
 alongside additional multimodal features. Audio functionality
 is still under development.
-
-## Screenshots
-
-Add application screenshots to the `screenshots/` directory
-and display them here.
-
-## Author
-
-Developed as a personal project to explore Python,
-desktop application development, and AI integration.
