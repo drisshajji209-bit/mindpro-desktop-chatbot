@@ -18,7 +18,7 @@ import tkinter as tk
 # ---------------- CONFIGURATION ----------------
 
 
-API_KEY = "YOUR_OPENROUTER_API_KEY"  # Keep private; do not upload this file with a real key.
+API_KEY = "YOURE_API_KEY"  # Keep private; do not upload this file with a real key.
 
 ctk.set_appearance_mode("dark")
 ctk.set_default_color_theme("blue")
